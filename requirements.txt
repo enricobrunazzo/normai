@@ -1,0 +1,7 @@
+google-generativeai
+fastapi
+uvicorn
+streamlit
+python-dotenv
+pydantic
+pytest
